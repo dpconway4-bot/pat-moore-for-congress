@@ -39,6 +39,16 @@
       "source": "/analysis",
       "destination": "/analysis.html",
       "permanent": false
+    },
+    {
+      "source": "/phonebank",
+      "destination": "/phonebank.html",
+      "permanent": false
+    },
+    {
+      "source": "/phone-bank",
+      "destination": "/phonebank.html",
+      "permanent": false
     }
   ],
   "headers": [
